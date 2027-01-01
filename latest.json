@@ -1,19 +1,19 @@
 {
-  "version": "0.8.0",
-  "url": "https://github.com/christomutchy-pixel/trackline-studio/releases/download/v0.8.0/TracklineStudioSetup.exe",
-  "sha256": "4b1ddca5133661a7e925bedb2010fd67d6a16f3adcaf76bafe6ab2dd28463299",
-  "size": 10664448,
+  "version": "0.9.0",
+  "url": "https://github.com/christomutchy-pixel/trackline-studio/releases/download/v0.9.0/TracklineStudioSetup.exe",
+  "sha256": "02f2d47738e2d5a041e23bd033343740dfdae5b7362e09bdb108c48b76f215a6",
+  "size": 10865664,
   "date": "2027-01-02",
   "notes": [
+    "Drop an MP3 anywhere on the window, or press + Add MP3",
+    "Hear myself is on every page now, with less delay and every effect on",
+    "Voc-Beat Blender fits your vocals into a finished beat with one button",
+    "Tools for your clips: stretch, pitch, fades, chop, reverse, even loudness and more",
+    "Switch between the whole song and just the beat from any page",
+    "Change the sound you're using right from the Notes page",
+    "Drag tracks up and down to put them in order",
     "More room: every page has the whole window to itself",
-    "A new Notes page, with bigger notes, a proper piano and one clear colour",
-    "Drag MP3s, samples and built-in sounds straight onto a track",
     "New songs start with six audio tracks",
-    "Pads and grid are one page now, and the circle is gone",
-    "Your beat plays back exactly how you tapped it",
-    "Every new beat track gets its own beat",
-    "Record two or more mics at once, or stack your voice in layers",
-    "Pads that record bit by bit: start and stop adding while the loop keeps playing",
-    "Play notes and drums on your computer keyboard, or a MIDI one"
+    "Your beat plays back exactly how you tapped it"
   ]
 }
