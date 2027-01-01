@@ -1,10 +1,12 @@
 {
-  "version": "0.5.1",
-  "url": "https://github.com/christomutchy-pixel/trackline-studio/releases/download/v0.5.1/TracklineStudioSetup.exe",
-  "sha256": "b770960060d9bead9c8a5aef343cda5e8a6b08105eefb531ff689a658f0d51d4",
-  "size": 10649088,
-  "date": "2027-01-01",
+  "version": "0.6.0",
+  "url": "https://github.com/christomutchy-pixel/trackline-studio/releases/download/v0.6.0/TracklineStudioSetup.exe",
+  "sha256": "5189c29159612a2855073b738ad6c289f064535b9a049c1db0752f193f47f86c",
+  "size": 10669056,
+  "date": "2027-01-02",
   "notes": [
+    "Every new beat track gets its own beat",
+    "Record two or more mics at once, or stack your voice in layers",
     "Pads that record bit by bit: start and stop adding while the loop keeps playing",
     "A sharper, more detailed look",
     "Play notes and drums on your computer keyboard, or a MIDI one",
