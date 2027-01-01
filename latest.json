@@ -1,0 +1,15 @@
+{
+  "version": "0.3.0",
+  "url": "https://github.com/christomutchy-pixel/trackline-studio/releases/download/v0.3.0/TracklineStudioSetup.exe",
+  "sha256": "91608ca9d32a3ae54afe5965fa656329c2ad883d5ceb62ae286dcd0f496ab6c5",
+  "size": 10467328,
+  "date": "2027-01-01",
+  "notes": [
+    "A lyric maker that listens to your beat, with a rhyme dictionary",
+    "Your own VST3 plugins, up to eight on every track",
+    "Auto snap for doubles, beats and song parts",
+    "Beats stretch to fit your song's tempo",
+    "Notes as long as you like, and zoom on the timeline",
+    "Updates from inside the program"
+  ]
+}

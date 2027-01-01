@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Trackline Studio</title>
+<meta name="claude:search" content="Download page for Trackline Studio, a free Windows music program (a simple DAW) for making beats, recording vocals, mixing and mastering. Visitors play a song made in it, try a working beat maker in the page, see screenshots and download it. Dark graphite with big red, lime and blue track clips.">
+<meta name="description" content="A free music program for Windows. Make the beat, record your vocals, mix, master and export.">
+<link rel="icon" href="img/icon.png">
+<link rel="canonical" href="https://tracklinestudio.com/">
+<meta property="og:title" content="Trackline Studio">
+<meta property="og:description" content="A free music program for Windows. Make the beat, record your vocals, mix, master and export.">
+<meta property="og:image" content="https://tracklinestudio.com/img/share.jpg">
+<meta property="og:url" content="https://tracklinestudio.com/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..900&display=swap">
+<style>
+:root{--bg:#0d0e11;--panel:#1b1d22;--line:#2c3037;--ink:#f3f5f7;--soft:#aab1bc;--red:#e8604a;--lime:#b8f13a;--blue:#4c8ff0;--dark:#0f120a}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{margin:0;background:var(--bg);color:var(--ink);color-scheme:dark;font:17px/1.55 Archivo,Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2{font-weight:800;font-stretch:118%;line-height:1.04;letter-spacing:-.015em;margin:0;text-wrap:balance}
+h1{font-size:clamp(36px,5.2vw,60px)}h2{font-size:clamp(30px,4.2vw,48px)}
+p{margin:0;max-width:60ch}img{display:block;width:100%;height:auto}a{color:inherit}
+.band{padding:clamp(56px,8vw,112px) max(5vw,16px)}.in{max-width:1240px;margin:auto}
+button,.btn{font:700 16px/1 Archivo,sans-serif;min-height:48px;padding:0 22px;border:0;border-radius:8px;display:inline-flex;align-items:center;justify-content:center;gap:10px;cursor:pointer;text-decoration:none}
+:focus-visible{outline:3px solid #fff;outline-offset:3px}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+nav{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line);padding:0 max(5vw,16px)}
+nav div{max-width:1240px;margin:auto;display:flex;align-items:center;gap:28px;height:64px}
+nav b{display:flex;align-items:center;gap:11px;font-weight:800;font-stretch:112%;margin-right:auto;white-space:nowrap}
+nav a:not(.btn){text-decoration:none;color:var(--soft);font-weight:600;font-size:15px}nav a:not(.btn):hover{color:#fff}
+nav .btn{background:var(--lime);color:var(--dark);min-height:44px;padding:0 18px}
+@media(max-width:760px){nav a:not(.btn){display:none}}
+</style>
+<nav><div>
+<b><svg width="34" height="26" viewBox="0 0 34 26" aria-hidden="true"><rect width="20" height="6.6" rx="3.3" fill="#e8604a"/><rect x="6" y="9.6" width="27" height="6.6" rx="3.3" fill="#b8f13a"/><rect x="2.5" y="19.2" width="16" height="6.6" rx="3.3" fill="#4c8ff0"/></svg>Trackline Studio</b>
+<a href="#beat">Try it</a><a href="#inside">What's inside</a><a href="#updates">Updates</a><a class="btn" href="#download">Download</a>
+</div></nav>
+
+<style>
+.hero{position:relative;padding-top:clamp(36px,5vw,68px);overflow:hidden;background:repeating-linear-gradient(90deg,#ffffff0a 0 1px,transparent 1px calc(100vw/16))}
+.say{padding:0 max(5vw,16px)}.say .in{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:24px 56px;align-items:end}
+.say p{color:var(--soft);font-size:18px}.go{display:flex;flex-wrap:wrap;gap:12px;margin-top:20px}
+.lime{background:var(--lime);color:var(--dark)}.lime:hover{background:#cbff55}
+.ghost{background:#272a31;color:#fff}.ghost:hover{background:#343841}
+.tracks{position:relative;margin-top:clamp(32px,4.5vw,60px);cursor:pointer;touch-action:pan-y}
+.clip{height:clamp(58px,8.6vw,122px);margin-bottom:clamp(7px,.9vw,12px);border-radius:clamp(14px,2vw,26px);overflow:hidden;animation:in .9s cubic-bezier(.16,1,.3,1) backwards}
+.clip canvas{display:block;width:100%;height:100%}
+.c1{background:var(--red);margin-right:16vw;border-top-left-radius:0;border-bottom-left-radius:0}
+.c2{background:var(--lime);margin-left:9vw;border-top-right-radius:0;border-bottom-right-radius:0;animation-delay:.1s}
+.c3{background:var(--blue);margin-right:31vw;margin-left:4vw;animation-delay:.2s}
+@keyframes in{from{transform:translateX(-105vw)}}
+.head{position:absolute;top:-12px;bottom:-2px;width:3px;background:#fff;left:0;pointer-events:none}
+.head::before{content:"";position:absolute;left:-8px;top:-2px;width:19px;height:16px;background:#fff;clip-path:polygon(0 0,100% 0,100% 55%,50% 100%,0 55%)}
+.now{position:absolute;right:max(5vw,16px);bottom:clamp(8px,2vw,30px);width:22vw;text-align:right;color:var(--soft);font-size:15px;line-height:1.35}
+.shot{padding:clamp(24px,3.4vw,44px) max(5vw,16px) 0}.shot .in{border-radius:12px 12px 0 0;overflow:hidden;border:1px solid #3a3f48;border-bottom:0;box-shadow:0 -12px 60px #0009}
+@media(max-width:760px){.say .in{grid-template-columns:minmax(0,1fr)}.now{position:static;width:auto;text-align:left;padding:8px 16px 0}.shot{padding-right:0}.shot .in{border-radius:12px 0 0 0;border-right:0}.shot img{width:190%;max-width:none}}
+</style>
+<header class="hero">
+<div class="say"><div class="in">
+<h1>Make the beat, record the vocals and finish the song in one free program</h1>
+<div><p>Trackline Studio is a music program for Windows that stays simple. Everything from the first kick to the finished MP3 is already in it.</p>
+<div class="go"><a class="btn lime dl" href="#download">Download for Windows</a><button class="ghost" id="play" aria-pressed="false">Play the song</button></div></div>
+</div></div>
+<div class="tracks" id="tracks"><div class="clip c1"><canvas></canvas></div><div class="clip c2"><canvas></canvas></div><div class="clip c3"><canvas></canvas></div><i class="head" id="head"></i>
+<div class="now" id="now">This is the starter song, made and mastered in Trackline. Click anywhere on it to jump.</div></div>
+<div class="shot"><div class="in"><img src="img/rec.webp" width="1640" height="960" alt="Trackline Studio recording a vocal over a beat, with the timeline on top and the beat maker and mixer below"></div></div>
+<audio id="song" src="audio/starter.mp3" preload="none"></audio>
+</header>
+
+<style>
+#beat{background:var(--red);color:#1d0a06}
+#beat .top{display:flex;flex-wrap:wrap;gap:20px 48px;justify-content:space-between;align-items:end}
+#beat p{font-weight:500}
+.deck{margin-top:34px;background:#15171a;color:var(--ink);border-radius:16px;padding:clamp(14px,2vw,26px);box-shadow:0 18px 0 #0002}
+.bar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-bottom:18px}
+.bar label{display:flex;align-items:center;gap:12px;margin-left:auto;color:var(--soft);font-size:15px;font-weight:600}
+.bar input{accent-color:var(--lime);width:130px;height:44px}.bar output{color:var(--lime);width:78px;white-space:nowrap;font-weight:700;font-variant-numeric:tabular-nums}
+.row{display:grid;grid-template-columns:96px repeat(16,minmax(0,1fr));gap:5px;margin-top:6px;align-items:center}
+.row span{font-weight:700;font-size:15px;border-left:4px solid var(--c);padding-left:10px;white-space:nowrap}
+.row button{min-height:0;height:clamp(40px,4.3vw,54px);padding:0;border-radius:5px;background:#32363e}
+.row button:nth-child(8n+6),.row button:nth-child(8n+7),.row button:nth-child(8n+8),.row button:nth-child(8n+9){background:#23262c}
+.row button[aria-pressed=true]{background:var(--c)}.row button.at{box-shadow:inset 0 0 0 2px #fff}
+@media(max-width:760px){.row{grid-template-columns:repeat(8,minmax(0,1fr));margin-top:14px}.row span{grid-column:1/-1}.bar label{margin-left:0}}
+</style>
+<section class="band" id="beat"><div class="in">
+<div class="top"><h2>Try the beat maker right here</h2><p>Click the squares, then press play. These are real sounds from the program, which comes with 37 of them.</p></div>
+<div class="deck">
+<div class="bar"><button class="lime" id="bplay" aria-pressed="false">Play beat</button><button class="ghost" id="bnew">New beat</button><button class="ghost" id="bclear">Clear</button>
+<label for="bpm">Tempo <input id="bpm" type="range" min="70" max="170" value="140"><output id="bout">140 BPM</output></label></div>
+<div id="grid"></div>
+</div></div></section>
+
+<style>
+#inside{background:#15171b}
+.feat{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(24px,5vw,72px);align-items:center}.feat+.feat{margin-top:clamp(64px,9vw,130px)}
+.feat.flip{grid-template-columns:minmax(0,7fr) minmax(0,5fr)}.flip .txt{order:2}
+.feat p{color:var(--soft);margin-top:16px}.feat ul{margin:20px 0 0;padding:0;list-style:none}.feat li{padding:11px 0;border-top:1px solid var(--line);font-weight:600}
+.pic{border-radius:22px;padding:clamp(20px,3.4vw,44px) 0 0 clamp(20px,3.4vw,44px);overflow:hidden;height:clamp(270px,36vw,460px)}
+.pic img{height:100%;width:100%;object-fit:cover;object-position:0 0;border-radius:12px 0 0 0}
+.p1{background:var(--blue)}.p2{background:var(--lime)}.p3{background:var(--red)}
+@media(max-width:860px){.feat,.feat.flip{grid-template-columns:minmax(0,1fr)}.flip .txt{order:0}}
+.more{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0 48px;margin-top:clamp(56px,8vw,110px)}
+.more div{border-top:3px solid var(--c);padding:18px 0 34px}.more b{font-size:20px;font-stretch:110%;display:block;margin-bottom:4px}.more p{color:var(--soft);font-size:16px}
+@media(max-width:860px){.more{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:520px){.more{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="inside"><div class="in">
+<div class="feat"><div class="txt"><h2>Vocals that sound finished</h2><p>Vox Stacker is built into every vocal track. Pick a sound, press Quick Mix, and it sets the levels for your voice.</p>
+<ul><li>Autotune that follows your song's key</li><li>21 vocal presets, from clean to heavy</li><li>Hear yourself live with every effect on</li><li>Room for eight of your own VST3 plugins on each track</li></ul></div>
+<div class="pic p1"><img loading="lazy" src="img/mixer.webp" width="623" height="615" alt="Vox Stacker's vocal controls: tune, speed, smooth, compression, delay and reverb"></div></div>
+<div class="feat flip"><div class="txt"><h2>Stuck for words? It listens to the beat</h2><p>The Lyrics page scans your beat, works out the style and writes rough verses and hooks that fit its length. Change any line you want.</p>
+<ul><li>Write about any topic you type in</li><li>Rewrite one part and keep the rest</li><li>Click any word to see what rhymes with it</li></ul></div>
+<div class="pic p2"><img loading="lazy" src="img/lyrics.webp" width="1000" height="615" alt="The Lyrics page, with the beat type, written lyrics and a list of rhymes"></div></div>
+<div class="feat"><div class="txt"><h2>Auto snap puts it all in place</h2><p>One button lines your doubles up with the lead vocal, puts beats on the bar and names the verses and hooks. Then you only need a small nudge.</p>
+<ul><li>Beats stretch to fit your song's tempo</li><li>Zoom right in to see where everything sits</li><li>Ctrl+Z takes any of it back</li></ul></div>
+<div class="pic p3"><img loading="lazy" src="img/song.webp" width="900" height="450" alt="The song timeline zoomed in, showing notes and clips on each track"></div></div>
+<div class="more">
+<div style="--c:var(--red)"><b>One-button master</b><p>Max Master scans the song and gets it loud and balanced.</p></div>
+<div style="--c:var(--lime)"><b>WAV and MP3 export</b><p>Full quality WAV, or 320 kbps MP3.</p></div>
+<div style="--c:var(--blue)"><b>Your own sounds</b><p>Add a whole folder of drum kits and use them like the built-in ones.</p></div>
+<div style="--c:var(--blue)"><b>Notes as long as you like</b><p>Drag a note up to 16 bars and the beat grows with it.</p></div>
+<div style="--c:var(--red)"><b>Saves as you go</b><p>If it closes without saving, it offers your song back.</p></div>
+<div style="--c:var(--lime)"><b>Nothing to sign up for</b><p>No account and no trial. Download it and start.</p></div>
+</div></div></section>
+
+<style>
+#updates{background:var(--lime);color:var(--dark)}
+.up{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:36px 72px}.up p{margin-top:16px;font-weight:500}
+.up ol{margin:0;padding:0;list-style:none}.up li{border-top:2px solid var(--dark);padding:13px 0;font-weight:700;font-size:18px;line-height:1.35}.up h3{margin:0 0 14px;font-size:22px;font-stretch:110%}
+@media(max-width:860px){.up{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="updates"><div class="in up">
+<div><h2>New versions come to you</h2><p>Trackline checks for a new version when it opens. Press Update and it downloads, installs and opens again. Your songs and recordings stay where they are.</p></div>
+<div><h3>New in version <span class="ver">0.3.0</span></h3><ol id="notes"><li>A lyric maker that listens to your beat, with a rhyme dictionary</li><li>Your own VST3 plugins, up to eight on every track</li><li>Auto snap for doubles, beats and song parts</li></ol></div>
+</div></section>
+
+<style>
+#download{overflow:hidden;position:relative;padding-bottom:clamp(150px,20vw,290px)}
+.get{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:36px 72px;align-items:start}
+.big{font-size:20px;min-height:68px;padding:0 34px;margin:26px 0 12px}.big[aria-disabled=true]{background:#343841;color:#dfe3e8;cursor:default}
+.get small{display:block;color:var(--soft);font-size:15px}
+.get dl{margin:0}.get dl div{display:grid;grid-template-columns:130px minmax(0,1fr);gap:16px;padding:13px 0;border-top:1px solid var(--line)}.get dt{color:var(--soft)}.get dd{margin:0;font-weight:600}
+.foot{position:absolute;left:0;right:0;bottom:0}.foot i{display:block;height:clamp(24px,4vw,58px);margin-bottom:8px;border-radius:30px}
+@media(max-width:860px){.get{grid-template-columns:minmax(0,1fr)}}
+footer{background:var(--bg);padding:22px max(5vw,16px) 30px;color:var(--soft);font-size:14px}footer div{max-width:1240px;margin:auto;display:flex;flex-wrap:wrap;gap:6px 28px;justify-content:space-between}
+</style>
+<section class="band" id="download"><div class="in get">
+<div><h2>Download Trackline Studio</h2><a class="btn lime big dl" id="get" href="#download">Download for Windows</a><small id="size">Free. Version <span class="ver">0.3.0</span>.</small></div>
+<dl><div><dt>Needs</dt><dd>Windows 10 or 11, 64-bit</dd></div>
+<div><dt>Installing</dt><dd>Open the file and press Install. It doesn't need an administrator.</dd></div>
+<div><dt>Windows warning</dt><dd>Trackline is new and isn't signed yet, so Windows may say "unknown publisher". Choose More info, then Run anyway.</dd></div>
+<div><dt>Plugins</dt><dd>Loads VST3 effects. VST3 instruments and VST2 plugins don't work yet.</dd></div>
+<div><dt>Recording</dt><dd>Any mic Windows can see. Use headphones so the beat doesn't get into the take.</dd></div></dl>
+</div><div class="foot" aria-hidden="true"><i style="background:var(--red);width:46%;border-radius:0 30px 30px 0"></i><i style="background:var(--lime);margin-left:22%;border-radius:30px 0 0 30px"></i><i style="background:var(--blue);margin-left:8%;width:38%"></i></div></section>
+<footer><div><span>Trackline Studio</span><span>Built with JUCE. VST is a trademark of Steinberg Media Technologies GmbH.</span></div></footer>
+
+<script>
+{
+const $=i=>document.getElementById(i), all=q=>[...document.querySelectorAll(q)];
+// ---- the song: three real layers of it (bass, everything, top end), drawn as clips
+const layers={low:'000000111000100000000000SNESJOPTQEQKLV>UJOMTSHKRIY?THQFWSKFTEZBPKPIUULBTKUG;;XBNMB<NGOP;<TIKPC<JJJU<<LRATF>FMCY><EV<TH?@OEYENLQITRODSLULERMNPUQESKNU?UJOMTSHKQKX>TIQFWSJITE910000000',
+full:'433232434231434132323312TMFRLNPTPERJMU@UKNNTRGMQJX?TJPFWRJHTEZBPLOIUULCTKUF;=XAOLB=OGPO;=THLOB=KIKU<<NQCSF>HLDX><GU<UG?CODYDNLRHTRNDSKUKFRNMPUPESJOSATKNMTRHLPLW>TKPGVSIKSD810000000',
+high:'123221112120223142322211546TI9754QL8665LQ;875EV:554;Y=8655Y=4857YA8863XB5423VE5312SH6413QK7523LQ9412FT:412<Z;4223Z=4531Y?4646XB8755WD6757UH9865RK8555NO;764IS9665?X=8766Y=4110000000'};
+const val=Object.values(layers).map(s=>[...s].map(c=>(c.charCodeAt(0)-48)/42)), cv=all('.clip canvas'), box=$('tracks'), song=$('song'), head=$('head'), still=matchMedia('(prefers-reduced-motion:reduce)').matches;
+const at=()=>song.duration?song.currentTime/song.duration:0;
+function draw(){
+  const w=box.clientWidth,x=at()*w; head.style.transform=`translateX(${x}px)`;
+  cv.forEach((c,k)=>{
+    const r=c.parentElement,d=Math.min(devicePixelRatio||1,2),cw=r.clientWidth,ch=r.clientHeight,left=r.offsetLeft;
+    if(c.width!==Math.round(cw*d)||c.height!==Math.round(ch*d)){c.width=Math.round(cw*d);c.height=Math.round(ch*d)}
+    const g=c.getContext('2d');g.setTransform(d,0,0,d,0,0);g.clearRect(0,0,cw,ch);
+    const step=Math.max(6,w/180),v=val[k];
+    for(let i=0;i*step<w;i++){const px=i*step-left;if(px<-step||px>cw)continue;
+      const n=v[Math.min(v.length-1,Math.floor(i*step/w*v.length))],near=song.paused?0:Math.max(0,1-Math.abs(i*step-x)/70),h=Math.max(4,n*ch*.72*(1+near*.3));
+      g.fillStyle=i*step<x?'#0d0e11':'rgba(13,14,17,.36)';g.beginPath();g.roundRect(px,ch/2-h/2,step*.56,h,step*.28);g.fill()}
+  });
+}
+const loop=()=>{draw();if(!song.paused)requestAnimationFrame(loop)};
+const resize=new ResizeObserver(draw);resize.observe(box);
+const label=()=>{const on=!song.paused;$('play').textContent=on?'Pause the song':'Play the song';$('play').setAttribute('aria-pressed',on)};
+const start=()=>{stopBeat();song.play().then(loop).catch(()=>{$('now').textContent="The song couldn't play in this browser."})};
+['play','pause','ended'].forEach(e=>song.addEventListener(e,()=>{label();draw()}));
+$('play').onclick=()=>song.paused?start():song.pause();
+box.onclick=e=>{const p=(e.clientX-box.getBoundingClientRect().left)/box.clientWidth,go=()=>{song.currentTime=p*song.duration;draw()};
+  if(song.duration)go();else{song.addEventListener('loadedmetadata',go,{once:true});song.load()} if(song.paused)start()};
+
+// ---- the beat maker
+const rows=[['Kick','kick','--red'],['Clap','clap','--red'],['Hat','hat','#e0a233'],['Open hat','open','#e0a233'],['808','808','#2fb5a0'],['Perc','perc','#8f70ee']];
+const beats=[['x.....x...x.....','........x.......','x.x.x.x.x.x.xxxx','..............x.','x.....x...x.....','...x......x...x.'],['x..x......x..x..','....x.......x...','x.xxx.x.x.xxx.x.','......x.........','x..x......x.....','.......x......x.'],['x.......x.x.....','....x.......x..x','xxx.x.x.xxx.x.x.','..........x.....','x.......x.......','..x..x....x..x..'],['x...x...x...x...','....x.......x...','x.x.x.x.x.x.x.x.','..x...x...x...x.','x.....x.x.......','.........x...x..']];
+let which=0,on=beats[0].map(r=>[...r].map(c=>c==='x')),ctx,buf={},timer=0,step=0,next=0;
+$('grid').innerHTML=rows.map(([n,,c],r)=>`<div class="row" style="--c:${c[0]==='-'?`var(${c})`:c}"><span>${n}</span>${on[r].map((v,s)=>`<button data-r="${r}" data-s="${s}" aria-pressed="${v}" aria-label="${n}, step ${s+1}"></button>`).join('')}</div>`).join('');
+const pads=rows.map((_,r)=>all(`#grid [data-r="${r}"]`));
+const show=()=>pads.forEach((p,r)=>p.forEach((b,s)=>b.setAttribute('aria-pressed',on[r][s])));
+async function ready(){
+  ctx=ctx||new (window.AudioContext||window.webkitAudioContext)();await ctx.resume();
+  if(!buf.kick)await Promise.all(rows.map(async([,f])=>{buf[f]=await ctx.decodeAudioData(await (await fetch(`audio/${f}.wav`)).arrayBuffer())}));
+}
+let low;
+function hit(r,t){const s=ctx.createBufferSource(),g=ctx.createGain();s.buffer=buf[rows[r][1]];g.gain.value=[.95,.7,.45,.4,.9,.5][r];s.connect(g).connect(ctx.destination);s.start(t);
+  if(r===4){if(low){low.g.gain.setTargetAtTime(0,t,.008)}low={g}}}
+function tick(){const len=15/$('bpm').value;
+  while(next<ctx.currentTime+.12){rows.forEach((_,r)=>{if(on[r][step])hit(r,next)});const s=step;setTimeout(()=>{if(timer)pads.forEach(p=>p.forEach((b,i)=>b.classList.toggle('at',i===s)))},Math.max(0,(next-ctx.currentTime)*1000));next+=len;step=(step+1)%16}}
+function stopBeat(){clearInterval(timer);timer=0;$('bplay').textContent='Play beat';$('bplay').setAttribute('aria-pressed',false);all('.at').forEach(b=>b.classList.remove('at'))}
+$('bplay').onclick=async()=>{if(timer)return stopBeat();try{await ready()}catch{$('bplay').textContent="Sound didn't load";return}
+  song.pause();step=0;next=ctx.currentTime+.06;timer=setInterval(tick,25);$('bplay').textContent='Stop';$('bplay').setAttribute('aria-pressed',true)};
+$('grid').onclick=async e=>{const b=e.target.closest('button');if(!b)return;const r=+b.dataset.r,s=+b.dataset.s;on[r][s]=!on[r][s];b.setAttribute('aria-pressed',on[r][s]);if(on[r][s]&&!timer)try{await ready();hit(r,ctx.currentTime)}catch{}};
+$('bnew').onclick=()=>{which=(which+1)%beats.length;on=beats[which].map(r=>[...r].map(c=>c==='x'));show()};
+$('bclear').onclick=()=>{on=on.map(r=>r.map(()=>false));show()};
+$('bpm').oninput=()=>$('bout').textContent=$('bpm').value+' BPM';
+
+// ---- newest version, from the same file the program checks
+const waiting=()=>{$('get').textContent='Download opens soon';$('get').setAttribute('aria-disabled',true);$('get').removeAttribute('href')};
+fetch('latest.json',{cache:'no-store'}).then(r=>r.json()).then(v=>{
+  all('.ver').forEach(e=>e.textContent=v.version);
+  $('notes').replaceChildren(...v.notes.map(n=>Object.assign(document.createElement('li'),{textContent:n})));
+  if(/^https:\/\//.test(v.url)){all('.dl').forEach(a=>a.href=v.url);$('size').textContent=`Free. Version ${v.version}, ${(v.size/1048576).toFixed(0)} MB.`}else waiting();
+}).catch(waiting);
+draw();
+}
+</script>
+</body>
+</html>
