@@ -1,11 +1,11 @@
 {
-  "version": "0.5.0",
-  "url": "https://github.com/christomutchy-pixel/trackline-studio/releases/download/v0.5.0/TracklineStudioSetup.exe",
-  "sha256": "71e6816cc90b1cfe57e99dd42be93fb96291672b5dde5eaf4740b8ebebf42b7f",
-  "size": 10646528,
+  "version": "0.5.1",
+  "url": "https://github.com/christomutchy-pixel/trackline-studio/releases/download/v0.5.1/TracklineStudioSetup.exe",
+  "sha256": "b770960060d9bead9c8a5aef343cda5e8a6b08105eefb531ff689a658f0d51d4",
+  "size": 10649088,
   "date": "2027-01-01",
   "notes": [
-    "Pads: tap out a beat on 16 big squares, with five kits",
+    "Pads that record bit by bit: start and stop adding while the loop keeps playing",
     "A sharper, more detailed look",
     "Play notes and drums on your computer keyboard, or a MIDI one",
     "36 new sounds: guitars, violin, trombone, flute, synths and trap drums",
