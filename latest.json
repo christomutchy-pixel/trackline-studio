@@ -1,19 +1,17 @@
 {
-  "version": "0.9.0",
-  "url": "https://github.com/christomutchy-pixel/trackline-studio/releases/download/v0.9.0/TracklineStudioSetup.exe",
-  "sha256": "02f2d47738e2d5a041e23bd033343740dfdae5b7362e09bdb108c48b76f215a6",
-  "size": 10865664,
+  "version": "0.10.0",
+  "url": "https://github.com/christomutchy-pixel/trackline-studio/releases/download/v0.10.0/TracklineStudioSetup.exe",
+  "sha256": "89254b02f18636ac5e0a388436b4c4320d1efb301ba335d8efceaefbb3d1c23f",
+  "size": 22093312,
   "date": "2027-01-02",
   "notes": [
+    "Hear myself doesn't freeze the program any more. It's on each vocal track in the mixer, one track at a time",
+    "The mixer sits under your song now, and you can minimize it",
+    "Tuned Up: hard auto tune for your vocals",
+    "Our plugins are separate now: press + Plugin to add Vox Stacker, Tuned Up, Voc-Beat Blender or Max Master",
+    "Songs you made before keep their sound",
     "Drop an MP3 anywhere on the window, or press + Add MP3",
-    "Hear myself is on every page now, with less delay and every effect on",
-    "Voc-Beat Blender fits your vocals into a finished beat with one button",
     "Tools for your clips: stretch, pitch, fades, chop, reverse, even loudness and more",
-    "Switch between the whole song and just the beat from any page",
-    "Change the sound you're using right from the Notes page",
-    "Drag tracks up and down to put them in order",
-    "More room: every page has the whole window to itself",
-    "New songs start with six audio tracks",
-    "Your beat plays back exactly how you tapped it"
+    "Drag tracks up and down to put them in order"
   ]
 }
